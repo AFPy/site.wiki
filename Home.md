@@ -16,3 +16,7 @@ Ce site fonctionne avec Flask et permet :
 - d'afficher des flux RSS :
   - Planet vient de https://www.afpy.org/planet/ ([Planet](http://www.planetplanet.org/)), et
   - Acutalités et Offres d'emploi viennent du site en ([Plone](http://plone.fr/)).
+
+Une proposition de maquette pour un nouveau visuel
+
+![](https://img11.hostingpics.net/pics/749473RefonteAFPY2.png)
